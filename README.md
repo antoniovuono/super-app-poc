@@ -34,18 +34,12 @@ super-app-poc/
 
 ## 🛠️ Instalação
 
-1. Clone o repositório:
-```bash
-git clone [url-do-repositorio]
-cd super-app-poc
-```
-
-2. Instale as dependências:
+1. Instale as dependências:
 ```bash
 pnpm install
 ```
 
-3. Instale as dependências iOS (apenas para macOS):
+2. Instale as dependências iOS (apenas para macOS):
 ```bash
 cd packages/host/ios && pod install
 cd ../../shopping/ios && pod install
@@ -104,3 +98,5 @@ cd packages/host && pnpm start --reset-cache
 [Instruções sobre como contribuir com o projeto]
 
 ## 📄 Licença
+
+ISC
