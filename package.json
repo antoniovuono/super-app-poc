@@ -1,0 +1,22 @@
+{
+  "name": "super-app-poc",
+  "version": "1.0.0",
+  "description": "Super App example with Module Federation",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "mprocs -c mprocs/host.yaml",
+    "start:shopping": "mprocs -c mprocs/shopping.yaml",
+    "run:host:ios": "pnpm --filter host ios",
+    "run:host:android": "pnpm --filter host android",
+    "run:shopping:ios": "pnpm --filter shopping ios",
+    "run:shopping:android": "pnpm --filter shopping android"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "dependencies": {
+    "mprocs": "^0.7.3"
+  }
+}

@@ -1,0 +1,3 @@
+procs:
+  Shopping:
+  shell: pnpm --filter shopping start:standalone

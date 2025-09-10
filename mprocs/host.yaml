@@ -1,0 +1,7 @@
+procs:
+  Host:
+    shell: pnpm --filter host start
+    stop: SIGKILL
+  Shopping:
+    shell: pnpm --filter shopping start
+    stop: SIGKILL
